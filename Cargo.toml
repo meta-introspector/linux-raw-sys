@@ -10,7 +10,7 @@ edition = "2021"
 keywords = ["linux", "uapi", "ffi"]
 categories = ["external-ffi-bindings"]
 exclude = ["/gen", "/.*"]
-rust-version = "1.63"
+# rust-version = "1.63"
 
 [dependencies]
 core = { version = "1.0.0", optional = true, package = "rustc-std-workspace-core" }
@@ -58,3 +58,5 @@ std = []
 no_std = []
 elf = []
 rustc-dep-of-std = ["core", "no_std"]
+
+#[workspace]
